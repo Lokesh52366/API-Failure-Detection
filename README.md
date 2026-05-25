@@ -1,25 +1,19 @@
-# AI-powered API Failure Detection Backend
+# @babel/code-frame
 
-This repository contains the backend scaffold for the hackathon project.
-It is designed for a clean, scalable Node.js stack with Express, MongoDB, Groq, and WebSockets.
+> Generate errors that contain a code frame that point to source locations.
 
-## Structure
+See our website [@babel/code-frame](https://babeljs.io/docs/babel-code-frame) for more information.
 
-- `src/api/` - request handling, routes, controllers, validators, middleware
-- `src/services/` - core domain services for logs, AI analysis, recommendations, alerts, websocket, Groq integration
-- `src/models/` - MongoDB schemas and models
-- `src/jobs/` - background workers and scheduled processing
-- `src/config/` - environment configuration and service settings
-- `src/db/` - database connection and retry logic
-- `src/events/` - internal event bus and publisher/subscriber abstractions
-- `src/utils/` - shared helper utilities
+## Install
 
-## Getting Started
+Using npm:
 
-1. Copy `.env.example` to `.env`
-2. Install dependencies: `npm install`
-3. Start the server: `npm run dev`
+```sh
+npm install --save-dev @babel/code-frame
+```
 
-## Notes
+or using yarn:
 
-This scaffold includes folder structure and setup planning only. Implementation details are left for development.
+```sh
+yarn add @babel/code-frame --dev
+```
